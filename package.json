@@ -1,0 +1,20 @@
+{
+  "name": "plivo-ivr-demo",
+  "version": "1.0.0",
+  "description": "A demo IVR system using Plivo Voice API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "plivo": "^4.42.0"
+  },
+  "devDependencies": {
+    "ngrok": "^5.0.0-beta.2",
+    "nodemon": "^3.1.0"
+  }
+}
